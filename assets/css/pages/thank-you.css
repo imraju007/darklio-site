@@ -1,0 +1,118 @@
+.thank-you-page{
+    min-height: 100vh;
+    padding: 128px 24px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.thank-you-container{
+    width: 100%;
+    margin-inline: auto;
+}
+.thank-you-content{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.thank-you-content h1{
+    font-size: 3.75rem;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    color: white;
+    font-weight: 500;
+    width: fit-content;
+    margin-inline: auto;
+    margin-bottom: 44px;
+}
+.thank-you-content p {
+    color: #9ca3af;
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #a78bfa, #f472b6, #fb923c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% auto;
+}
+
+
+.actions{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+/* BUTTONS */
+.thank-you-btn{
+    margin-top: 40px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    transition: all 0.3s ease;
+}
+.thank-you-btn svg{
+    width: 16px;
+    height: 16px;
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+.thank-you-btn:hover svg{
+    transform: translateX(4px);
+}
+
+
+.thank-you-btn.primary {
+    width: auto;
+    padding: 14px 30px;
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    background: #ffffff;
+    color: #000000;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.thank-you-btn.primary:hover {
+    background: oklch(96.7% 0.003 264.542);
+}
+
+.thank-you-btn.secondary {
+    width: 100%;
+    padding: 14px 30px;
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.20);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.thank-you-btn.secondary:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* md:text-7xl */
+@media (min-width: 768px) {
+    .thank-you-content h1 {
+        font-size: 4.5rem;
+    }
+}
+
+/* lg:text-8xl */
+@media (min-width: 1024px) {
+    .thank-you-content h1 {
+        font-size: 6rem;
+    }
+}

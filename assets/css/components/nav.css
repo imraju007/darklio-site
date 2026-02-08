@@ -1,0 +1,137 @@
+/* ============================= */
+/* Header */
+/* ============================= */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: rgba(5, 5, 5, 0.5);
+    backdrop-filter: blur(24px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-container{
+    max-width: 1536px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.nav-header-inner {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo {
+    outline: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-logo-icon {
+    width: auto;
+    height: 40px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-left: 120px;
+}
+
+.nav-links a {
+    outline: none;
+    text-decoration: none;
+    background: none;
+    border: none;
+    color: #9ca3af;
+    cursor: pointer;
+    transition: color 0.2s;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-links .active {
+    color: white;
+}
+.nav-header-actions{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.mobile-nav-btn{
+    color: #fff;
+}
+.mobile-nav-btn svg{
+    pointer-events: none;
+}
+.mobile-nav-btn.is-open .nav-close{
+    display: none;
+}
+.mobile-nav-btn:not(.is-open) .nav-open{
+    display: none;
+}
+.mobile-nav-menu{
+    width: 40px;
+    height: 40px;
+}
+.mobile-nav-container.active{
+    display: flex;
+    opacity: 1;
+}
+.mobile-nav-container{
+    display: none;
+    opacity: 0;
+    width: 100%;
+    color: #fff;
+    /*display: flex;*/
+    flex-direction: column;
+    justify-content: space-between;
+    padding-block: 24px;
+    transition: all 10s ease;
+}
+.mobile-nav-links{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 60px;
+}
+.mobile-nav-links a{
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 12px;
+}
+.mobile-nav-links a:hover{
+    color: rgba(255, 255, 255, 0.7);
+}
+.mobile-nav-links a.active{
+    color: #fff;
+}
+.mobile-nav-header-actions{
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 16px;
+}
+.mobile-nav-header-actions a{
+
+}

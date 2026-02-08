@@ -1,0 +1,389 @@
+.dashboard-section {
+    min-height: 100vh;
+    padding: 128px 24px;
+    color: #fff;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+/* Header */
+
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.dashboard-header h1{
+    font-size:36px;
+    margin-bottom:6px;
+}
+
+.dashboard-header p{
+    color:#9ca3af;
+    font-size:15px;
+}
+.dashboard-header-action{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.dashboard-header-action a{
+    text-decoration: none;
+    padding-block:10px;
+    padding-inline:16px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    font-size: 14px;
+    font-weight: 500;
+    color:#d1d5dc;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.2s;
+}
+.dashboard-header-action a.gray{
+    background: #9ca3af;
+    color: rgba(255, 255, 255, 0.7);
+}
+.dashboard-header-action a:hover{
+    transform: translateY(-4px);
+}
+.dashboard-grid{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+.dashboard-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:24px;
+    transition:.3s;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+}
+
+.dashboard-card:hover{
+    background:rgba(255,255,255,.08);
+    border-color:rgba(255,255,255,.2);
+
+}
+
+.dashboard-card h3{
+    font-size:20px;
+    font-weight: 500;
+    margin-bottom:16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dashboard-card h3 .copy-icon{
+    position: absolute;
+    margin-left: 4px;
+    width: 24px;
+    height: 24px;
+    padding: 6px;
+    border-radius: 8px;
+    color: #9ca3af;
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+.dashboard-card h3 .copy-icon:hover{
+    background: #dadada26;
+    color: #fff;
+}
+
+.dashboard-card h3 .copy-response-text{
+    margin-left: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #b8c0cd;
+    transform: translateY(-4px) translateX(28px);
+    position: absolute;
+    letter-spacing: 0.01rem;
+}
+
+.dashboard-info{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+    color: #99a1af;
+}
+.dashboard-info-item{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.dashboard-card svg{
+    width: 16px;
+    height: 16px;
+}
+
+.dashboard-card span{}
+
+.dashboard-info-item .red{
+    color: #F6339AFF;
+}
+.dashboard-info-item .green{
+    color: #00C950FF;
+}
+
+/* Tag */
+
+.tag{
+    background:rgba(168,85,247,.2);
+    border:1px solid rgba(168,85,247,.3);
+    color:#d8b4fe;
+    font-size:12px;
+    padding:4px 8px;
+    border-radius:999px;
+    margin-left:8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Buttons */
+
+.dashboard-card-action{
+    display: flex;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.dashboard-card button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width:100%;
+    padding-block:10px;
+    padding-inline:16px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    font-size: 14px;
+    font-weight: 500;
+    color:#d1d5dc;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.dashboard-card button:hover{
+    background:rgba(255,255,255,.1);
+    color:#fff;
+    transform:translateY(-4px);
+}
+
+.dashboard-card button.green{
+    background: linear-gradient(to right bottom, oklch(0.723 0.219 149.579) 0%, oklch(0.696 0.17 162.48) 100%);
+
+}
+.dashboard-card button.purple{
+    background: linear-gradient(to right bottom, oklch(0.627 0.265 303.9) 0%, oklch(0.656 0.241 354.308) 100%);
+}
+.dashboard-card button.blue{
+    background: linear-gradient(to right bottom, #2B7FFFFF 0%, #00B8DBFF 100%);
+    font-weight: 500;
+}
+.dashboard-card button.orange{
+    background: linear-gradient(to right bottom, rgba(255, 105, 0, 1) 0%, rgba(240, 177, 1, 1) 100%);
+    color: #fff;
+}
+
+
+.right-modal {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 50%;
+    max-width: 776px;
+    z-index: 999999;
+    padding: 100px 64px;
+
+    border: 1px solid rgba(5, 5, 5, 0.08);
+
+    /* CLOSED STATE */
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+
+    /* ANIMATION */
+    transition:
+            transform 0.5s ease,
+            opacity 0.5s ease;
+}
+
+.right-modal.glass{
+    background: linear-gradient(
+            135deg,
+            rgba(255, 105, 0, 0.25),
+            rgba(0, 200, 255, 0.25)
+    );
+    /*background: linear-gradient(*/
+    /*        135deg,*/
+    /*        rgba(240, 177, 1, 0.25),*/
+    /*        rgba(0, 184, 219, 0.25)*/
+    /*);*/
+
+    backdrop-filter: blur(34px);
+    -webkit-backdrop-filter: blur(34px);
+
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+            -8px 0 30px rgba(0, 0, 0, 0.25),
+            inset 0 0 0 rgba(255, 255, 255, 0.1);
+}
+
+/* OPEN STATE */
+.right-modal.active {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+.close-modal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    color: #fff;
+    text-decoration: none;
+    /*border: none;*/
+    font-size: 24px;
+    position: absolute;
+    left: 26px;
+    top: 20px;
+    cursor: pointer;
+    padding: 8px;
+    /*background: rgba(255, 255, 255, .2);*/
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+    background: linear-gradient(
+            135deg,
+            rgba(50, 50, 50, 0.35),
+            rgba(20, 20, 20, 0.35)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.35);
+}
+.close-modal:hover{
+    background: rgba(255, 51, 51, 0.3);
+}
+
+.modal-header{
+    width: 100%;
+    display: inline-flex;
+    gap: 8px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.modal-header h3{
+    font-size: 20px;
+}
+
+.modal-header span{
+    background: linear-gradient(to right bottom, #2B7FFFFF 0%, #00B8DBFF 100%);
+    padding: 6px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 16px;
+    transform: translateY(-13px);
+}
+
+.modal-body{
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 12px;
+    margin-block: 24px;
+}
+.modal-card{
+    /*background:rgba(255,255,255,.05);*/
+    background: linear-gradient(
+            135deg,
+            rgba(50, 50, 50, 0.5),
+            rgba(20, 20, 20, 0.5)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.35);
+    /*border:1px solid rgba(255,255,255,.1);*/
+    border-radius:12px;
+    padding:20px 24px;
+    transition:.3s;
+    backdrop-filter: blur(12px);
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-card:hover{
+    background:rgba(255,255,255,.08);
+    border-color:rgba(255,255,255,.2);
+
+}
+.modal-card a{
+    cursor: pointer;
+    text-decoration: none;
+    color: #99a1af;
+    transition: all 0.3s ease;
+}
+.modal-card a:hover{
+    cursor: pointer;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1)
+}
+.modal-card button{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #99a1af;
+}
+.modal-card button svg{
+    width: 24px;
+    height: 24px;
+}
+.modal-card button:hover{
+    transform: scale(1.1);
+    color: #f33;
+}
+
+@media (max-width: 768px) {
+    .right-modal {
+        width: 100%;
+        border-radius: 0 !important;
+    }
+    .dashboard-grid{
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    .dashboard-card button span{
+        display: none;
+    }
+    .dashboard-card button svg{
+        width: 24px;
+        height: 24px;
+    }
+}
+
+

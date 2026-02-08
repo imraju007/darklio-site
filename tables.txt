@@ -1,0 +1,41 @@
+CREATE TABLE `users` (
+`id` INT UNSIGNED NOT NULL AUTO_INCREMENT ,
+`email` varchar(200) COLLATE utf8mb4_unicode_ci NOT NULL ,
+`password` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL ,
+`name` VARCHAR(600) COLLATE utf8mb4_unicode_ci NOT NULL ,
+`ip` VARCHAR(100) COLLATE utf8mb4_unicode_ci NOT NULL ,
+`secure` VARCHAR(64) COLLATE utf8mb4_unicode_ci NOT NULL ,
+`status` VARCHAR(32) COLLATE utf8mb4_unicode_ci NOT NULL ,
+`created_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ,
+UNIQUE KEY `email` (`email`(191)),
+PRIMARY KEY (`id`)
+) ENGINE = InnoDB;
+
+CREATE TABLE tokens (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) NOT NULL,
+    token VARCHAR(64) NOT NULL,
+    expiry DATETIME NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+    INDEX (email),
+    INDEX (token)
+)ENGINE = InnoDB;
+
+
+CREATE TABLE licenses (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT,
+    order_id VARCHAR(255) NOT NULL,
+    licence_key VARCHAR(255) NOT NULL,
+    plan VARCHAR(100) NOT NULL,
+    max_site INT NOT NULL,
+    domains TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+
+    INDEX (user_id),
+    INDEX (licence_key),
+    INDEX (plan)
+)ENGINE = InnoDB;
+
+

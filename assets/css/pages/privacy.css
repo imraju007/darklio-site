@@ -1,0 +1,191 @@
+.privacy{
+    min-height:100vh;
+    padding-inline: 24px;
+    padding-block: 128px;
+}
+
+.privacy-container{
+    width:100%;
+    max-width:896px;
+    margin-inline:auto;
+}
+
+/* Header */
+.privacy-header{
+    text-align:center;
+    margin-bottom:64px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:999px;
+    font-size:14px;
+    font-weight:400;
+    color: #8ec5ff;
+    margin-bottom:20px;
+    background:rgba(59,130,246,.1);
+    border:1px solid rgba(59,130,246,.2);
+}
+
+.privacy-header h1{
+    color: #fff;
+    font-size:72px;
+    line-height:1;
+    margin-bottom:24px;
+    letter-spacing: -1.8px;
+    font-weight: 500;
+}
+
+.privacy-header h1 span{
+    background:linear-gradient(to right, oklch(0.714 0.203 305.504) 0%, oklch(0.718 0.202 349.761) 50%, oklch(0.75 0.183 55.934) 100%);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.updated{
+    color:#99a1af;
+    font-size:20px;
+}
+
+/* Feature grid */
+.privacy-features{
+    display:grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap:24px;
+    margin-bottom:64px;
+}
+
+.feature{
+    background:oklab(0.999994 0.0000455678 0.0000200868 / 0.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:16px;
+    padding:24px;
+    backdrop-filter:blur(8px);
+}
+
+.feature .feature_icon{
+    color: #c27aff;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 12px;
+}
+
+.feature h3{
+    font-size:18px;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom:8px;
+}
+
+.feature p{
+    color:#99a1af;
+    font-size:14px;
+    font-weight: 400;
+}
+
+/* Policy card */
+.policy-card{
+    max-width: none;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:24px;
+    padding:40px;
+    backdrop-filter:blur(8px);
+}
+
+.policy-card {
+    :where(& > :not(:last-child)) {
+        margin-bottom: 32px;
+    }
+}
+
+.privacy-card-inner{
+    padding-top:32px;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+.policy-card section:first-child{
+    border-top:none;
+    margin-top:0;
+    padding-top:0;
+}
+
+.policy-card h2{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-size:24px;
+    margin-bottom:16px;
+}
+.privacy-icon{
+    width: 24px;
+    height: 24px;
+    color: #c27aff;
+}
+
+.privacy-card-body{
+    color: #d1d5dc;
+    line-height: 26px;
+}
+.privacy-card-body p{
+    font-size:16px;
+    font-weight: 400;
+    /*word-break: break-word;*/
+    white-space: normal;
+}
+
+.privacy-card-body {
+    :where(& > :not(:last-child)) {
+        margin-bottom: 16px;
+    }
+}
+.privacy-card-body strong{
+    color: #fff;
+    font-weight: bold;
+}
+
+.policy-card .privacy-qsn{
+    color: #fff;
+    font-size:16px;
+    font-weight: 600;
+    line-height:26px;
+}
+
+.policy-card li{
+    font-size:16px;
+    font-weight: 400;
+    color: #99a1af;
+    line-height:26px;
+}
+
+.policy-card ul{
+    margin-left:20px;
+}
+
+.policy-card code{
+    background:rgba(147,51,234,.2);
+    color:#d8b4fe;
+    padding:2px 6px;
+    border-radius:6px;
+}
+.privacy-contact-us{
+    list-style: none;
+    color: #99a1af;
+    margin: 0 !important;
+}
+.privacy-contact-us{
+    :where(& > :not(:last-child)) {
+        margin-bottom: 8px
+    }
+}
+
+.policy-card a{
+    color:#c084fc;
+    text-decoration:none;
+}
+
+.policy-card a:hover{
+    text-decoration:underline;
+}

@@ -1,0 +1,145 @@
+.docs-section {
+    min-height: 100vh;
+    padding: 128px 24px;
+}
+
+.docs-container {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+}
+/* Header */
+
+.docs-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.docs-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    background: rgba(59,130,246,0.1);
+    border: 1px solid rgba(59,130,246,0.2);
+    color: #93c5fd;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+}
+
+.docs-header h1 {
+    color: white;
+    font-size: 72px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.docs-header p {
+    color: #9ca3af;
+    font-size: 1.125rem;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Grid */
+
+.docs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+/* Cards */
+
+.docs-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 1rem;
+    padding: 2rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.docs-card:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(255,255,255,0.20);
+    transform: translateY(-4px);
+}
+
+.docs-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    color: white;
+}
+
+/* Icon gradients */
+
+.docs-card.yellow .docs-icon {
+    background: linear-gradient(135deg,#facc15,#fb923c);
+}
+
+.docs-card.purple .docs-icon {
+    background: linear-gradient(135deg,#a855f7,#ec4899);
+}
+
+.docs-card.blue .docs-icon {
+    background: linear-gradient(135deg,#06b6d4,#3b82f6);
+}
+
+.docs-card.green .docs-icon {
+    background: linear-gradient(135deg,#22c55e,#10b981);
+}
+
+.docs-card h3 {
+    color: white;
+    margin-bottom: 0.75rem;
+}
+
+.docs-card p {
+    color: #9ca3af;
+}
+
+/* Quickstart */
+
+.docs-quickstart {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.docs-quickstart h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Steps */
+
+.docs-step {
+    margin-bottom: 1.5rem;
+}
+
+.docs-step span {
+    color: #9ca3af;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.docs-step pre {
+    background: rgba(0,0,0,0.4);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    color: #d1d5db;
+    font-size: 0.875rem;
+    overflow-x: auto;
+}

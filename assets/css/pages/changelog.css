@@ -1,0 +1,209 @@
+.changelog-section {
+    min-height: 100vh;
+    padding: 128px 24px;
+}
+
+.changelog-container {
+    width: 100%;
+    max-width: 1024px;
+    margin-inline: auto;
+}
+
+/* Header */
+.changelog-header{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 16px;
+    font-size:14px;
+    color:#dab2ff;
+    background: color-mix(in oklab, #ad46ff 10%, transparent);
+    border:1px solid rgba(168,85,247,.2);
+    border-radius:999px;
+    margin-bottom:20px;
+}
+
+.changelog-header h1{
+    color:#fff;
+    font-size:72px;
+    font-weight:500;
+    line-height:1;
+    margin-bottom:16px;
+}
+
+.changelog-header h1 span{
+    background:linear-gradient(90deg,#c084fc,#ec4899,#f97316);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.changelog-header p{
+    max-width:672px;
+    margin-inline:auto;
+    color:#9ca3af;
+    font-size:20px;
+    font-weight:400;
+}
+
+/* Timeline */
+.timeline{
+    position:relative;
+}
+
+/*.timeline::before{*/
+/*    content:"";*/
+/*    position:absolute;*/
+/*    left:28px;*/
+/*    top:40px;*/
+/*    bottom:0;*/
+/*    width:1px;*/
+/*    background:linear-gradient(to bottom,rgba(255,255,255,.2),transparent);*/
+/*}*/
+
+/* Item */
+.timeline-item{
+    position:relative;
+}
+.timeline-content{
+    display:flex;
+    gap:24px;
+    margin-bottom:32px;
+}
+.timeline-line{
+    width:1px;
+    position: absolute;
+    left: 24px;
+    top: 80px;
+    bottom: 0;
+    background: linear-gradient(oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+.timeline-dot{
+    flex-shrink: 0;
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:linear-gradient(to right bottom, oklch(0.558 0.288 302.321) 0%, oklch(0.592 0.249 0.584) 50%, oklch(0.646 0.222 41.116) 100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:14px;
+    font-weight:600;
+    box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.558 0.153983 -0.243379 / 0.3) 0px 10px 15px -3px, oklab(0.558 0.153983 -0.243379 / 0.3) 0px 4px 6px -4px;
+}
+
+/* Card */
+.timeline-card{
+    flex:1;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:24px;
+    padding:32px;
+    transition:.2s ease;
+}
+
+.timeline-card:hover{
+    background:rgba(255,255,255,.07);
+    border-color:rgba(255,255,255,.2);
+}
+
+/* Card header */
+.card-header{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.card-header h2{
+    color:#fff;
+    font-size:24px;
+    font-weight:500;
+}
+
+.card-header time{
+    margin-left:auto;
+    color:#6a7282;
+    font-size:16px;
+}
+
+/* Labels */
+.label{
+    color:#fff;
+    font-size:12px;
+    padding-inline: 12px;
+    padding-block: 4px;
+    border-radius:999px;
+}
+
+.latest{
+    background:linear-gradient(to right, oklch(0.627 0.265 303.9) 0%, oklch(0.656 0.241 354.308) 100%);
+}
+
+.major{
+    background:linear-gradient(to right, oklch(0.705 0.213 47.604) 0%, oklch(0.637 0.237 25.331) 100%);
+}
+
+/* Changes */
+.changes{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.changes li{
+    display:flex;
+    align-items:start;
+    gap:12px;
+    margin-bottom:12px;
+}
+
+.change-badge{
+    flex-shrink:0;
+    padding-inline: 8px;
+    padding-block: 4px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Types */
+.new{
+    background:oklab(0.792 -0.184039 0.0990491 / 0.1);
+    color:#05df72;
+    border-color:oklab(0.792 -0.184039 0.0990491 / 0.2);
+}
+.improved{
+    background:oklab(0.707 -0.0437502 -0.159094 / 0.1);
+    color:#51a2ff;
+    border-color:oklab(0.707 -0.0437502 -0.159094 / 0.2);
+}
+.fixed{
+    background:oklab(0.75 0.102507 0.151596 / 0.1);
+    color:#ff8904;
+    border-color:oklab(0.75 0.102507 0.151596 / 0.2);
+}
+.change-inner{
+    flex: 1;
+    display: flex;
+    align-items: start;
+    gap: 8px;
+}
+.change-inner svg{
+    width: 16px;
+    height: 16px;
+    color: #99a1af;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+.change-text{
+    color:#d1d5dc;
+    font-size:16px;
+    font-weight: 400;
+}

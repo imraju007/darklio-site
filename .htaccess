@@ -1,0 +1,98 @@
+RewriteEngine on
+RewriteCond %{HTTPS} !on
+ErrorDocument 404 https://localhost/darklio/404.html
+RewriteRule ^(.*)$ https://localhost/darklio/$1 [R,L]
+
+RewriteRule ^styles/(.*)$ assets/$1
+
+RewriteRule ^features/$ pages/features.php
+RewriteRule ^features$ pages/features.php
+
+RewriteRule ^demo/$ pages/demo.php
+RewriteRule ^demo$ pages/demo.php
+
+RewriteRule ^pricing/$ pages/pricing.php
+RewriteRule ^pricing$ pages/pricing.php
+
+RewriteRule ^faq/$ pages/faq.php
+RewriteRule ^faq$ pages/faq.php
+
+RewriteRule ^docs/$ pages/docs.php
+RewriteRule ^docs$ pages/docs.php
+
+RewriteRule ^about/$ pages/about.php
+RewriteRule ^about$ pages/about.php
+
+RewriteRule ^changelog/$ pages/changelog.php
+RewriteRule ^changelog$ pages/changelog.php
+
+RewriteRule ^roadmap/$ pages/roadmap.php
+RewriteRule ^roadmap$ pages/roadmap.php
+
+RewriteRule ^privacy-policy/$ pages/privacy.php
+RewriteRule ^privacy-policy$ pages/privacy.php
+
+RewriteRule ^terms-and-conditions/$ pages/terms.php
+RewriteRule ^terms-and-conditions$ pages/terms.php
+
+RewriteRule ^refund-policy/$ pages/refund.php
+RewriteRule ^refund-policy$ pages/refund.php
+
+RewriteRule ^contact-us/$ pages/contact-us.php
+RewriteRule ^contact-us$ pages/contact-us.php
+
+RewriteRule ^login/$ pages/login.php
+RewriteRule ^login$ pages/login.php
+
+RewriteRule ^logout/$ pages/logout.php
+RewriteRule ^logout$ pages/logout.php
+
+RewriteRule ^change_password/$ pages/change_password.php
+RewriteRule ^change_password$ pages/change_password.php
+
+RewriteRule ^dashboard/$ pages/dashboard.php
+RewriteRule ^dashboard$ pages/dashboard.php
+
+RewriteRule ^forget/$ pages/forget_password.php
+RewriteRule ^forget$ pages/forget_password.php
+
+RewriteRule ^registration/$ pages/registration.php
+RewriteRule ^registration$ pages/registration.php
+
+RewriteRule ^payment/$ pages/payment_success.php
+RewriteRule ^payment$ pages/payment_success.php
+
+RewriteRule ^thank-you/$ pages/thank-you.php
+RewriteRule ^thank-you$ pages/thank-you.php
+
+RewriteRule ^reset/(.*)/$ pages/reset_password.php?token=$1
+RewriteRule ^reset/(.*)$ pages/reset_password.php?token=$1
+
+RewriteRule ^delete_domain/$ api/delete_domain.php
+RewriteRule ^delete_domain$ api/delete_domain.php
+
+RewriteRule ^activate_licence/$ api/activate_licence.php
+RewriteRule ^activate_licence$ api/activate_licence.php
+
+RewriteRule ^license/validate_license/$ api/plugin/validate_license.php
+RewriteRule ^license/validate_license$ api/plugin/validate_license.php
+
+RewriteRule ^license/remove_license_domain/$ api/plugin/remove_license_domain.php
+RewriteRule ^license/remove_license_domain$ api/plugin/remove_license_domain.php
+
+RewriteRule ^license/plugin-api/$ api/plugin/plugin-api.php
+RewriteRule ^license/plugin-api$ api/plugin/plugin-api.php
+
+RewriteRule ^license/activate-plugin/$ api/plugin/activate-plugin.php
+RewriteRule ^license/activate-plugin$ api/plugin/activate-plugin.php
+
+RewriteRule ^popup/info/$ api/plugin/popup-info.php
+RewriteRule ^popup/info$ api/plugin/popup-info.php
+
+
+
+RewriteRule ^404.html$ 404.php
+
+
+
+

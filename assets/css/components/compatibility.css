@@ -1,0 +1,107 @@
+.compatibility-section {
+    position: relative;
+    padding-block: 64px;
+    background: #050505;
+    overflow: hidden;
+}
+
+.compatibility-container {
+    width: 100%;
+    max-width: 1536px;
+    position: relative;
+    margin-inline: auto;
+    z-index: 10;
+}
+
+/* Header */
+.compatibility-header {
+    text-align: center;
+    max-width: 768px;
+    margin-inline: auto;
+    margin-bottom: 80px;
+}
+
+.compatibility-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: oklab(0.723 -0.18885 0.110891 / 0.1);
+    border: 1px solid oklab(0.723 -0.18885 0.110891 / 0.2);
+    color: #7bf1a8;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.compatibility-header h2 {
+    font-size: 60px;
+    color: #fff;
+    margin-bottom: 24px;
+    letter-spacing: -1.5px;
+}
+
+.compatibility-header p {
+    font-size: 20px;
+    color: #99a1af;
+}
+
+/* Grid */
+.compatibility-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    max-width: 1024px;
+    margin-inline: auto;
+}
+
+@media (max-width: 900px) {
+    .compatibility-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Card */
+.compatibility-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 24px;
+    padding: 32px;
+    backdrop-filter: blur(8px);
+}
+
+.compatibility-card h3 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+/* List */
+.compatibility-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.compatibility-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d1d5dc;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+.compatibility-list li svg{
+    width: 20px;
+    height: 20px;
+    color: #05df72;
+}
+
+/* Footer text */
+.compatibility-more {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+.compatibility-more p{
+    font-size: 14px;
+    color: #99a1af;
+}
